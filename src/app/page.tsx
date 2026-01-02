@@ -15,7 +15,7 @@ export default function Home() {
         <Aside className="flex-none" isAside={isAside} setIsAside={setIsAside}/>
       </div>
       <div className="flex-1">
-        <Header/>
+        <Header setIsAside={setIsAside}/>
         <Main/>
       </div>
     </div>
